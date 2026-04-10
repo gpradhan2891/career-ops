@@ -1,0 +1,46 @@
+# Career-Ops Profile — Gaurav Pradhan
+# Personalized for gpradhan2891
+
+identity:
+  name: "Gaurav Pradhan"
+  email: ""
+  location: "Ranchi, Jharkhand, India"
+  timezone: "Asia/Kolkata"
+  linkedin: "https://linkedin.com/in/gpradhan"
+  github: "https://github.com/gpradhan2891"
+  portfolio: ""
+
+target:
+  roles:
+    - "Technical Program Manager"
+    - "Senior Program Manager"
+    - "AI Program Manager"
+    - "Forward Deployed Engineer"
+    - "Learning Operations Manager"
+  seniority: "senior"
+  salary_min: 0
+  salary_target: 0
+  salary_max: 0
+  currency: "INR"
+  locations:
+    preferred: ["Bangalore", "Hyderabad", "Remote"]
+    acceptable: ["Mumbai", "Pune", "Delhi NCR"]
+    blocked: []
+  remote_policy: "hybrid"
+
+deal_breakers:
+  - "Pure non-technical PM roles with no AI/automation component"
+
+narrative:
+  headline: "Technical Program Manager | 8+ years | Cloud (GCP/Azure), AI Agents, Automation, Six Sigma"
+  superpower: "Bridging program management rigor with hands-on technical depth in AI, cloud, and automation"
+  differentiator: "Can architect AND manage — writes Python, deploys on GCP, builds AI agents, and runs programs at scale"
+
+language:
+  modes_dir: "modes"
+  output_language: "en"
+
+perplexity:
+  model: "sonar-pro"
+  temperature: 0.2
+  max_tokens: 4096

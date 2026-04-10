@@ -1,0 +1,27 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Output directories (user data, not committed)
+output/
+batch/tracker-additions/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+/test-results/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Local override
+.perplexity/local/

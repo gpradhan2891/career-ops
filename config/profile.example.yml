@@ -1,0 +1,46 @@
+# Career-Ops Profile Configuration
+# Copy this file to config/profile.yml and fill in your details
+# This file is NEVER auto-updated — it's yours.
+
+identity:
+  name: "Your Full Name"
+  email: "your@email.com"
+  location: "City, Country"
+  timezone: "Asia/Kolkata"
+  linkedin: "https://linkedin.com/in/yourprofile"
+  github: "https://github.com/yourusername"
+  portfolio: ""
+
+target:
+  roles:
+    - "Senior Program Manager"
+    - "Technical Program Manager"
+    - "AI Product Manager"
+  seniority: "senior"
+  salary_min: 0       # in local currency
+  salary_target: 0
+  salary_max: 0
+  currency: "INR"
+  locations:
+    preferred: ["Bangalore", "Hyderabad", "Remote"]
+    acceptable: ["Mumbai", "Pune"]
+    blocked: []
+  remote_policy: "hybrid"  # remote | hybrid | onsite
+
+deal_breakers:
+  - "No equity for senior roles"
+  - "Mandatory relocation outside India"
+
+narrative:
+  headline: "Technical Program Manager with 8+ years in cloud, AI, and automation"
+  superpower: ""
+  differentiator: ""
+
+language:
+  modes_dir: "modes"   # Change to modes/de, modes/fr, modes/ja for other languages
+  output_language: "en"
+
+perplexity:
+  model: "sonar-pro"   # sonar-pro (best) | sonar (faster/cheaper)
+  temperature: 0.2
+  max_tokens: 4096
